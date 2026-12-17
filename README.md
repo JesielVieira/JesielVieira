@@ -1,4 +1,4 @@
-Editor de vídeo e estudante front-end.
+Editor de vídeo, estudante de T.I.
 
 
 <!---
